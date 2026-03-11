@@ -1,0 +1,88 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Noto+Serif+SC:wght@400;600;700&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Inter", ui-sans-serif, system-ui, sans-serif;
+  --font-serif: "Noto Serif SC", ui-serif, Georgia, Cambria, "Times New Roman", Times, serif;
+}
+
+body {
+  font-family: var(--font-sans);
+  @apply bg-slate-50 text-slate-900 antialiased dark:bg-slate-950 dark:text-slate-100;
+}
+
+.markdown-body {
+  font-family: var(--font-serif);
+  @apply text-slate-800 leading-loose text-[15px] sm:text-base dark:text-slate-300;
+}
+
+.markdown-body table {
+  font-family: var(--font-sans);
+  @apply w-full text-left border-collapse text-sm my-6 rounded-xl overflow-hidden shadow-sm ring-1 ring-slate-200 dark:ring-slate-700/50;
+}
+
+.markdown-body th {
+  @apply border-b border-slate-200 bg-slate-50/80 p-3.5 font-semibold text-slate-700 uppercase tracking-wider text-xs dark:bg-slate-800/80 dark:border-slate-700/50 dark:text-slate-400;
+}
+
+.markdown-body td {
+  @apply border-b border-slate-100 p-3.5 text-slate-600 align-top bg-white dark:bg-slate-900/50 dark:border-slate-800 dark:text-slate-400;
+}
+
+.markdown-body tr:last-child td {
+  @apply border-b-0;
+}
+
+.markdown-body p {
+  @apply mb-5 last:mb-0 text-justify tracking-wide;
+}
+
+.markdown-body strong {
+  @apply font-bold text-slate-900 dark:text-slate-100;
+}
+
+.markdown-body ul, .markdown-body ol {
+  @apply pl-6 mb-5 space-y-2;
+}
+
+.markdown-body ul {
+  @apply list-disc;
+}
+
+.markdown-body ol {
+  @apply list-decimal;
+}
+
+.markdown-body h1, .markdown-body h2, .markdown-body h3, .markdown-body h4 {
+  font-family: var(--font-sans);
+  @apply font-bold text-slate-900 mt-8 mb-4 tracking-tight dark:text-slate-100;
+}
+
+.markdown-body h1 {
+  @apply text-2xl sm:text-3xl;
+}
+
+.markdown-body h2 {
+  @apply text-xl sm:text-2xl border-b border-slate-100 pb-2 dark:border-slate-800;
+}
+
+.markdown-body h3 {
+  @apply text-lg sm:text-xl;
+}
+
+.markdown-body blockquote {
+  @apply border-l-4 border-indigo-200 bg-indigo-50/50 px-4 py-3 my-5 rounded-r-lg italic text-slate-700 dark:border-indigo-900/50 dark:bg-indigo-900/10 dark:text-slate-400;
+}
+
+.markdown-body code {
+  font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono", "Courier New", monospace;
+  @apply bg-slate-100 text-pink-600 px-1.5 py-0.5 rounded text-sm dark:bg-slate-800 dark:text-pink-400;
+}
+
+.markdown-body pre {
+  @apply bg-slate-900 text-slate-50 p-4 rounded-xl overflow-x-auto my-5 text-sm shadow-inner dark:bg-black;
+}
+
+.markdown-body pre code {
+  @apply bg-transparent text-inherit p-0 rounded-none;
+}
